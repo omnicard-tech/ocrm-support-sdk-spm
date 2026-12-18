@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OCRMSupportSDK",
-            url: "https://github.com/omnicard-tech/ocrm-support-sdk-spm/releases/download/v1.0.35/OCRMSupportSDK.xcframework.zip",
-            checksum: "5d3265637f81e125412e9274e7a067d30257901c2fa05032430bd754eb6f74fb"
+            url: "https://github.com/omnicard-tech/ocrm-support-sdk-spm/releases/download/v1.1.0/OCRMSupportSDK.xcframework.zip",
+            checksum: "0bb298970a87a4ad2c2001988af77b062629f69a58d162f68a5b19379ca506f9"
         )
     ]
 )
